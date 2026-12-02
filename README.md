@@ -84,7 +84,7 @@ Through this project, I learned:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**ABHAY ARYA**
 
 A beginner Python project created to practice conditional flow statements and basic programming concepts.
 
